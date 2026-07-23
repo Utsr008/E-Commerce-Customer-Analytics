@@ -262,3 +262,62 @@ Perform exploratory analysis to understand customer behavior, sales trends, deli
 EDA successfully transformed raw transactional data into meaningful business insights that will be used in SQL analysis, Excel dashboards, and Power BI reports.
 
 ---
+
+# 📅 Day 6 – Customer Analytics
+
+## Objective
+
+Analyze customer behavior, customer distribution, purchasing patterns, and customer spending to generate actionable business insights.
+
+### Tasks Completed
+
+- Loaded the master dataset.
+- Calculated customer KPIs.
+- Analyzed customer distribution by state.
+- Analyzed customer distribution by city.
+- Studied monthly customer growth.
+- Identified one-time and repeat customers.
+- Identified top spending customers.
+- Analyzed customer spending distribution.
+- Compared average delivery time across states.
+- Generated customer analytics visualizations.
+
+### KPIs Calculated
+
+- Total Unique Customers
+- Total Orders
+- Average Orders per Customer
+- Repeat Customers
+- One-Time Customers
+- Average Customer Spending
+- Average Delivery Days
+
+### Business Insights
+
+- São Paulo (SP) has the highest customer concentration, making it the company's primary market.
+- Customer distribution is heavily concentrated in a few major states, indicating opportunities for regional expansion.
+- Most customers placed only one order, suggesting customer retention can be improved.
+- A small group of customers contributes significantly to overall revenue.
+- Customer spending is positively skewed, with most customers spending moderate amounts while a few high-value customers generate substantial revenue.
+- Delivery performance varies across states, highlighting regions where logistics optimization may be required.
+
+### Business Recommendations
+
+- Launch loyalty and rewards programs to increase repeat purchases.
+- Focus marketing campaigns on high-performing states while expanding into underrepresented regions.
+- Provide personalized offers to high-value customers.
+- Improve logistics and delivery efficiency in states with longer delivery times.
+- Segment customers for targeted marketing and retention strategies.
+
+### Deliverables
+
+- Customer Analytics Notebook
+- Customer KPI Summary
+- Customer Distribution Charts
+- Spending Analysis Charts
+- Delivery Analysis Charts
+- Updated Project Documentation
+
+### Outcome
+
+Customer analytics successfully identified purchasing behavior, customer distribution, spending patterns, and retention opportunities. These insights will support future SQL analysis, dashboard development, and business decision-making.
