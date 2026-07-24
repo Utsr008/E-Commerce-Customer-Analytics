@@ -321,3 +321,57 @@ Analyze customer behavior, customer distribution, purchasing patterns, and custo
 ### Outcome
 
 Customer analytics successfully identified purchasing behavior, customer distribution, spending patterns, and retention opportunities. These insights will support future SQL analysis, dashboard development, and business decision-making.
+
+
+# 📅 Day 7 – Product Analytics
+
+## Objective
+
+Analyze product performance, category trends, sales contribution, customer ratings, and revenue generation.
+
+### Tasks Completed
+
+- Calculated product KPIs.
+- Analyzed top-selling categories.
+- Measured revenue by category.
+- Compared average review scores.
+- Studied product weight distribution.
+- Analyzed order value distribution.
+- Identified top revenue-generating products.
+- Visualized review score distribution.
+
+### KPIs Calculated
+
+- Total Products
+- Total Categories
+- Average Review Score
+- Category Revenue
+- Product Revenue
+- Order Value Distribution
+
+### Business Insights
+
+- Identified the highest-selling product categories.
+- Measured category-wise revenue contribution.
+- Compared customer satisfaction across categories.
+- Identified products generating the highest revenue.
+- Observed product weight and order value patterns.
+
+### Business Recommendations
+
+- Prioritize inventory for top-selling categories.
+- Improve low-rated product categories.
+- Promote premium products with high revenue potential.
+- Optimize pricing and marketing using category performance.
+
+### Deliverables
+
+- Product Analytics Notebook
+- Product Performance Charts
+- Revenue Analysis
+- Review Analysis
+- Updated Project Documentation
+
+### Outcome
+
+Product analytics provided valuable insights into category performance, customer satisfaction, and revenue generation, supporting strategic product and marketing decisions.
