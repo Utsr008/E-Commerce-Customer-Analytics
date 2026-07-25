@@ -375,3 +375,59 @@ Analyze product performance, category trends, sales contribution, customer ratin
 ### Outcome
 
 Product analytics provided valuable insights into category performance, customer satisfaction, and revenue generation, supporting strategic product and marketing decisions.
+
+# 📅 Day 8 – Sales Analytics
+
+## Objective
+
+Analyze overall sales performance, revenue trends, average order value, regional revenue distribution, and payment behavior.
+
+### Tasks Completed
+
+- Calculated sales KPIs.
+- Measured total revenue.
+- Analyzed yearly revenue trends.
+- Analyzed monthly revenue trends.
+- Calculated average order value.
+- Compared revenue across states.
+- Studied payment method contribution.
+- Calculated monthly sales growth.
+- Generated sales performance visualizations.
+
+### KPIs Calculated
+
+- Total Revenue
+- Average Order Value (AOV)
+- Highest Order Value
+- Monthly Revenue
+- State-wise Revenue
+- Payment Method Revenue
+- Monthly Sales Growth
+
+### Business Insights
+
+- Identified peak sales periods.
+- Compared yearly business growth.
+- Measured revenue contribution by state.
+- Determined preferred payment methods.
+- Identified seasonal revenue patterns.
+- Measured average customer spending per order.
+
+### Business Recommendations
+
+- Increase inventory before peak sales months.
+- Expand marketing in high-performing regions.
+- Improve sales during low-performing months.
+- Encourage larger basket sizes using product bundles.
+- Focus retention strategies on high-value customers.
+
+### Deliverables
+
+- Sales Analytics Notebook
+- Revenue Trend Charts
+- Sales KPI Summary
+- Updated Project Documentation
+
+### Outcome
+
+Sales analytics provided a comprehensive understanding of revenue trends, customer spending behavior, and regional performance, supporting executive decision-making and future dashboard development.
