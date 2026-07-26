@@ -431,3 +431,54 @@ Analyze overall sales performance, revenue trends, average order value, regional
 ### Outcome
 
 Sales analytics provided a comprehensive understanding of revenue trends, customer spending behavior, and regional performance, supporting executive decision-making and future dashboard development.
+
+# 📅 Day 9 – Delivery & Logistics Analytics
+
+## Objective
+
+Analyze delivery performance, shipping efficiency, delivery delays, and regional logistics performance.
+
+### Tasks Completed
+
+- Calculated delivery KPIs.
+- Measured average delivery time.
+- Compared estimated and actual delivery dates.
+- Classified orders as on-time or late.
+- Analyzed delivery performance by state.
+- Measured delivery delays.
+- Generated logistics performance visualizations.
+
+### KPIs Calculated
+
+- Average Delivery Time
+- Fastest Delivery
+- Slowest Delivery
+- On-Time Delivery Rate
+- Late Delivery Rate
+- Average Delivery Delay
+- Delivery Performance by State
+
+### Business Insights
+
+- Evaluated logistics efficiency.
+- Identified states with the fastest and slowest deliveries.
+- Measured customer delivery experience.
+- Identified opportunities to reduce shipping delays.
+
+### Business Recommendations
+
+- Improve delivery performance in slower regions.
+- Optimize warehouse and inventory placement.
+- Strengthen carrier partnerships in high-delay states.
+- Monitor delivery KPIs through interactive dashboards.
+
+### Deliverables
+
+- Delivery Analytics Notebook
+- Logistics Performance Charts
+- Delivery KPI Summary
+- Updated Project Documentation
+
+### Outcome
+
+Delivery analytics provided actionable insights into shipping efficiency, delivery reliability, and regional logistics performance, helping improve customer satisfaction and operational efficiency.
