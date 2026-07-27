@@ -482,3 +482,51 @@ Analyze delivery performance, shipping efficiency, delivery delays, and regional
 ### Outcome
 
 Delivery analytics provided actionable insights into shipping efficiency, delivery reliability, and regional logistics performance, helping improve customer satisfaction and operational efficiency.
+
+# 📅 Day 10 – RFM Customer Segmentation
+
+## Objective
+
+Segment customers using Recency, Frequency, and Monetary (RFM) analysis to identify customer value and support targeted marketing strategies.
+
+### Tasks Completed
+
+- Calculated Recency, Frequency, and Monetary metrics.
+- Generated RFM scores.
+- Created customer segments.
+- Visualized segment distribution.
+- Analyzed customer purchase behavior.
+- Exported the RFM dataset for dashboard development.
+
+### KPIs Calculated
+
+- Recency
+- Frequency
+- Monetary
+- RFM Score
+- Customer Segment Distribution
+
+### Business Insights
+
+- Identified high-value customers.
+- Measured customer engagement levels.
+- Detected customers at risk of churn.
+- Evaluated purchasing frequency and spending patterns.
+
+### Business Recommendations
+
+- Reward high-value customers with loyalty benefits.
+- Re-engage customers showing signs of churn.
+- Personalize marketing campaigns using customer segments.
+- Increase customer lifetime value through targeted offers.
+
+### Deliverables
+
+- RFM Analysis Notebook
+- Customer Segmentation Charts
+- RFM Dataset
+- Updated Project Documentation
+
+### Outcome
+
+RFM analysis successfully segmented customers based on purchasing behavior, providing actionable insights for marketing, retention, and customer relationship management.
