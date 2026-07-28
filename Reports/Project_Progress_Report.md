@@ -530,3 +530,229 @@ Segment customers using Recency, Frequency, and Monetary (RFM) analysis to ident
 ### Outcome
 
 RFM analysis successfully segmented customers based on purchasing behavior, providing actionable insights for marketing, retention, and customer relationship management.
+
+# Day 11 – SQL Business Analysis
+
+## Objective
+
+The objective of Day 11 was to perform business analysis using SQL on the cleaned Olist E-Commerce dataset. The data was imported into a SQLite database, and SQL queries were written to extract meaningful business insights for decision-making.
+
+---
+
+## Technologies Used
+
+- SQLite
+- SQL
+- Python (sqlite3 & pandas)
+- DB Browser for SQLite
+- VS Code
+
+---
+
+## Database Created
+
+Database Name:
+
+```
+ecommerce.db
+```
+
+Tables Imported:
+
+- customers
+- orders
+- payments
+- order_items
+- products
+- reviews
+- sellers
+- category_translation
+
+---
+
+## SQL Concepts Covered
+
+- SELECT
+- WHERE
+- GROUP BY
+- ORDER BY
+- Aggregate Functions
+  - SUM()
+  - COUNT()
+  - AVG()
+- INNER JOIN
+- DISTINCT
+- LIMIT
+- Window Functions
+  - RANK()
+
+---
+
+# Business Questions Solved
+
+### 1. Total Revenue
+
+**Result**
+
+- Total Revenue = **16,008,872.12**
+
+---
+
+### 2. Total Orders
+
+**Result**
+
+- Total Orders = **99,441**
+
+---
+
+### 3. Total Sellers
+
+**Result**
+
+- Total Sellers = **3,095**
+
+---
+
+### 4. Revenue by Payment Method
+
+| Payment Type | Revenue |
+|--------------|---------:|
+| Credit Card | 12,542,084.19 |
+| Boleto | 2,869,361.27 |
+| Voucher | 379,436.87 |
+| Debit Card | 217,989.79 |
+| Not Defined | 0.00 |
+
+---
+
+### 5. Orders by Status
+
+| Status | Orders |
+|---------|-------:|
+| Delivered | 96,478 |
+| Shipped | 1,107 |
+| Cancelled | 625 |
+| Unavailable | 609 |
+| Invoiced | 314 |
+| Processing | 301 |
+| Created | 5 |
+| Approved | 2 |
+
+---
+
+### 6. Top 10 Customers by Revenue
+
+Highest Spending Customer:
+
+**13,664.08**
+
+---
+
+### 7. Revenue by State
+
+Top States:
+
+| State | Revenue |
+|-------|---------:|
+| SP | 5,998,226.96 |
+| RJ | 2,144,379.69 |
+| MG | 1,872,257.26 |
+| RS | 890,898.54 |
+| PR | 811,156.38 |
+
+---
+
+### 8. Monthly Order Trend
+
+Monthly order analysis was performed using:
+
+- Purchase Year
+- Purchase Month
+
+This provides insight into seasonal demand and sales growth over time.
+
+---
+
+### 9. Average Review Score
+
+Average Rating:
+
+**4.09 / 5**
+
+---
+
+### 10. Top Sellers
+
+Top seller revenue:
+
+**229,472.63**
+
+---
+
+### 11. Late Deliveries
+
+Late Deliveries:
+
+**7,827**
+
+---
+
+### 12. Customer Ranking
+
+Used SQL Window Function:
+
+```sql
+RANK() OVER(ORDER BY Revenue DESC)
+```
+
+to rank customers based on total spending.
+
+---
+
+# Key Business Insights
+
+- The platform generated over **16 million** in total revenue.
+- More than **99 thousand** orders were processed.
+- Credit Card is the most preferred payment method.
+- Approximately **97%** of orders were delivered successfully.
+- São Paulo (SP) generated the highest revenue.
+- Customer satisfaction is high with an average rating of **4.09**.
+- A small group of customers contributes significantly to total revenue.
+- Around **7,827** orders were delivered later than the estimated delivery date.
+- SQL window functions enabled customer ranking based on revenue.
+
+---
+
+# Files Created
+
+```
+Database/
+│
+└── ecommerce.db
+
+SQL/
+│
+├── Business_Analysis.sql
+└── outputs.sql
+```
+
+---
+
+# Skills Demonstrated
+
+- SQL Query Writing
+- Relational Database Analysis
+- Aggregate Functions
+- SQL Joins
+- Window Functions
+- Business KPI Analysis
+- Customer Analytics
+- Sales Analytics
+- Delivery Performance Analysis
+
+---
+
+## Status
+
+**Day 11 Successfully Completed ✅**
